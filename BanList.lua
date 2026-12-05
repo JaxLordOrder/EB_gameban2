@@ -5,7 +5,7 @@ local Ban = {
         --[3642743195] = {Motivo = '.'}, -- venda de raça
 
         [5677915950] = {Motivo = 'se alguém diz que pode contra o hardban,você acredita nessa pessoa? não né? então é exatamente assim que eu me sinto.'}, -- comprovante falso
-        [4917278693] = {Motivo = 'Voce nao sabe a verdadeira paz'}, -- de graca convidando gente pra Tokyo 
+        [7715575339] = {Motivo = 'Perdoar é diferente de confiar, siga sua vida e me esqueça, por favor'}, -- de graca convidando gente pra Tokyo 
         [8103890668] = {Motivo = '/antiunhardban'}, -- exploit
         [10344686478] = {Motivo = '/antiunhardban'}, -- exploit
         [8671098855] = {Motivo = 'D'}, -- Utilizando nome de terceiros e fazendo parte de EB cópia
